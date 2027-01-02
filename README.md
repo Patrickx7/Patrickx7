@@ -1,6 +1,6 @@
 # Olá, eu sou Patrick 👋
 
-- 💼 Desenvolvedor Júnior na **Z3US AI**
+- 💼 Desenvolvedor Júnior
 - 🎓 Cursando **Engenharia de Software** (Universidade Anhanguera) · Formado em Análise e Desenvolvimento de Sistemas
 - 🌱 Aprofundando em arquitetura de aplicações e boas práticas de desenvolvimento
 - 🌐 Inglês intermediário (B1)
